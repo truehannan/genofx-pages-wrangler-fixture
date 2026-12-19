@@ -1,0 +1,6 @@
+{
+  // a Pages project with a D1 database: the output folder and the migrations come from this file
+  "name": "fixture-pages-d1",
+  "pages_build_output_dir": "public",
+  "d1_databases": [{ "binding": "DB", "database_name": "fixture-pages-d1" }]
+}
